@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 图标前景：一株新芽，象征重新开始 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 茎 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52,78 L56,78 L56,50 L52,50 Z" />
+    <!-- 右叶 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M56,56 C68,56 74,48 74,38 C62,38 56,44 56,56 Z" />
+    <!-- 左叶 -->
+    <path
+        android:fillColor="#FFE0F2E9"
+        android:pathData="M52,64 C40,64 34,56 34,46 C46,46 52,52 52,64 Z" />
+</vector>

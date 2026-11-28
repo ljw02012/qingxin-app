@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">清心</string>
+    <string name="channel_reminder_name">每日提醒</string>
+    <string name="channel_reminder_desc">每天固定时间的打卡与鼓励提醒</string>
+</resources>

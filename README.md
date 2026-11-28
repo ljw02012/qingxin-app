@@ -41,7 +41,7 @@ gradle :app:assembleDebug
 | 模块 | 选型 |
 | --- | --- |
 | UI | Jetpack Compose + Material 3 |
-| 主题 | dynamicColorScheme（莫奈）+ 青竹绿兜底配色 |
+| 主题 | dynamicColorScheme（莫奈） |
 | 存储 | Room（破戒记录 / 心情）+ DataStore（设置） |
 | 提醒 | WorkManager 每日通知 |
 | 导出 | kotlinx.serialization JSON + 系统分享 |
@@ -68,11 +68,6 @@ app/src/main/java/com/qingxin/app/
 
 - 清单中**没有 INTERNET 权限**，应用无法联网
 - 所有数据存在本机 Room / DataStore，卸载即删除
-- 文案不评判、不说教；复发记录保留历史，不清零
 
-## 后续可加（未包含在 v1）
 
-- 桌面小组件（天数展示）
-- 冲动即时记录（不重置计数的" urge 日志"）
-- 加密备份
-- 内容屏蔽（需无障碍 / VPN，涉及商店审核政策，慎入）
+

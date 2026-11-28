@@ -1,5 +1,9 @@
 # 清心 · 戒色助手（Android / Kotlin / Jetpack Compose）
 
+**中文** | [English](README.en.md)
+
+隐私政策：[中文](docs/PRIVACY_POLICY.zh-CN.md) · [English](docs/PRIVACY_POLICY.en.md)
+
 一个**不联网、纯本地**的戒色打卡与自我管理 App。
 
 ## 功能

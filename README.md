@@ -1,5 +1,7 @@
 # 清心 · 戒色助手
 
+**中文** | [English](README.en.md)
+
 > 不联网、纯本地的戒色打卡与自我管理 Android App
 > Kotlin · Jetpack Compose · Material 3 · 莫奈动态取色
 
@@ -79,4 +81,4 @@ app/src/main/java/com/qingxin/app/
 
 ## License
 
-暂未指定许可证（保留所有权利）。
+基于 [MIT License](LICENSE) 开源发布，可自由使用、修改、分发。
